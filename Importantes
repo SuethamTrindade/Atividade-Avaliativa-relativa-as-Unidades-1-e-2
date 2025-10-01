@@ -1,0 +1,60 @@
+Encapsulameto 
+- Estrutural (atributos privados e metodos publicos)
+- Filtragem ( condicional)
+projetos em UML
+Sobreecrita de Metodos 
+Sobrecarga de Funções (JS não suporta)
+Operadores de Comparacão
+  |------ Construir expressões de testes
+Operadores Logicos 
+  |------ Construir expressões Compostas
+Test ser tem um @ ou um ponto testa em PJ
+Relacionamentos 
+- Herança
+- Relacioamento Simplis UML
+- Manipulação de Arrays
+const alunos = [];
+const aluno1 = new Aluno();
+aluno1.setMatricula("20230001");
+aluno1.setCurso("SI");
+
+const aluno2 = new Aluno();
+aluno2.setMatricula("20230002");
+aluno2.setCurso("ADS");
+
+const aluno3 = new Aluno();
+aluno3.setMatricula("20230003");
+aluno3.setCurso("PTR");
+alunos.push(aluno1, aluno2, aluno3);
+alunos.forEach((aluno, index) => {
+  console.log(`Aluno ${index + 1}`);
+  console.log("Matrícula:", aluno.getMatricula());
+  console.log("Curso:", aluno.getCurso());
+  console.log("----------");
+});
+lacos de repetiçao = 
+mostrar o conteudo o arrays usarPF.js
+--Estudar JSON
+--Transferencia de Dados
+--React
+--linkagem 
+--Banco de dados 
+--Formato ESM
+--async... { await...}
+--Tratamento de Exceções
+throw ---> Utilizada para gerar Exceções
+try{...} catch{...} --> Trata a Exceções
+V0 ferramenta para gerar prototicos
+UI
+UX
+engenharia de promts
+phantoex
+figma
+PWA - Progressive Web App
+React JS (WEB)
+React Native (Android e IOS)
+UX (Usabilidade)
+Responsividade
+Mobile First
+Acessibilidade
+FrontEnd Web - ReactJS (javaScript) React Native Mobile
